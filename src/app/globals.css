@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --emeraude: #0e3a30;
+  --nuit: #071f19;
+  --or: #c99a3e;
+  --or-clair: #e6c57d;
+  --ivoire: #f7f0e3;
+  --sable: #e9ddc8;
+  --encre: #14110d;
+  --brume: #b9c9c2;
+}
+
+@theme inline {
+  --color-emeraude: var(--emeraude);
+  --color-nuit: var(--nuit);
+  --color-or: var(--or);
+  --color-or-clair: var(--or-clair);
+  --color-ivoire: var(--ivoire);
+  --color-sable: var(--sable);
+  --color-encre: var(--encre);
+  --color-brume: var(--brume);
+  --font-display: var(--font-gilda), Georgia, serif;
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+  --font-arabic: var(--font-amiri), serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivoire);
+  color: var(--encre);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--or);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  background: var(--ivoire);
+  color: var(--emeraude);
+  padding: 0.6rem 1rem;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
