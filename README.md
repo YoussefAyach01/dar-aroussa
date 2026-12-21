@@ -1,5 +1,7 @@
 ﻿# Dar Aroussa
 
+> **Concept demo.** A self-initiated design and engineering proposal, not affiliated with any real business. Names, prices and copy are placeholders.
+
 Animated one-page site for Dar Aroussa (دار العروسة), a rental atelier for traditional Moroccan
 wedding wear (caftans, takchitas, jabadors). Visitors build a selection from the collection, see a
 live estimate, and send a request. Signature: a push-in from the whole embroidered kaftan to a macro
